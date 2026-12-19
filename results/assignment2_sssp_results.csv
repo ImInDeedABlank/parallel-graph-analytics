@@ -1,0 +1,11 @@
+version,cores,correct,avg_ms,median_ms,speedup,notes
+"Sequential baseline",1,Yes,32.669,31.843,1.000,"Exact match (5/5)"
+"Race-condition version",2,No,19.486,18.701,1.677,"FAILED 5/5 (reach 149799-149882, sum diff 77137)"
+"Race-condition version",4,No,12.114,11.914,2.697,"FAILED 5/5 (reach 142210-147059, sum diff 221857)"
+"Race-condition version",8,No,12.617,12.882,2.589,"FAILED 5/5 (reach 133947-141040, sum diff 117000)"
+"Critical/lock version",2,Yes,124.117,126.037,0.263,"Exact match (5/5)"
+"Critical/lock version",4,Yes,157.841,156.905,0.207,"Exact match (5/5)"
+"Critical/lock version",8,Yes,222.566,222.502,0.147,"Exact match (5/5)"
+"Atomic/reduction/safe",2,Yes,21.663,21.683,1.508,"Exact match (5/5)"
+"Atomic/reduction/safe",4,Yes,14.065,14.056,2.323,"Exact match (5/5)"
+"Atomic/reduction/safe",8,Yes,12.070,12.091,2.707,"Exact match (5/5)"

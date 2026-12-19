@@ -1,0 +1,8 @@
+graph_bench
+sssp_bench
+*.exe
+*.o
+*.out
+*.csr
+.DS_Store
+Thumbs.db
